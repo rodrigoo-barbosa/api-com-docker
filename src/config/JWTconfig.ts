@@ -13,7 +13,7 @@ interface JwtConfig {
   };
   refresh: {
     secret: string;
-    // Change this from SignOptions["expiresIn"] to string
+    // Change this from SignOptions["expiresIn"] to string .
     expiresIn: string;
   };
 }
