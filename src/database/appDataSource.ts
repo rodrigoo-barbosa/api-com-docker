@@ -7,7 +7,7 @@ export const appDataSource = new DataSource({
     port: 5432,
     username: "postgres",
     password: "123",
-    database: "reservaIot2",
+    database: "reservaIot",
     entities: ["src/entities/*.ts"],
     logging: true,
     synchronize: true,
