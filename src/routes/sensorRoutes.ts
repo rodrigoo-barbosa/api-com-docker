@@ -2,7 +2,7 @@ import { Router } from "express";
 import SensorController from "../controllers/SensorController.js";
 import SensorService from "../services/SensorService.js";
 import { validarBody } from "../middleware/validarBody.js";
-import { createSensorSchema } from "../validats/createSensorSchema.js";
+import { createSensorSchema } from "../validats/SensorSchema.js";
 
 const sensorRouter =  Router();
 const sensorService = new SensorService();

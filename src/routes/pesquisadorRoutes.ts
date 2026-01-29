@@ -2,7 +2,7 @@ import { Router } from "express";
 import PesquisadorController from "../controllers/PesquisadorController.js";
 import PesquisadorService from "../services/PesquisadorService.js";
 import { validarBody } from "../middleware/validarBody.js";
-import { createSensorSchema } from "../validats/createSensorSchema.js";
+import { createSensorSchema } from "../validats/SensorSchema.js";
 
 const pesquisadorRouter =  Router();
 const pesquisadorService = new PesquisadorService();
